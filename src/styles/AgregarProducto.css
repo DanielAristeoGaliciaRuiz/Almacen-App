@@ -1,0 +1,124 @@
+.producto-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+.producto-sidebar {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 2rem 1.25rem;
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.producto-sidebar .icon {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  align-self: center;
+}
+
+.producto-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.producto-nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.producto-nav a:hover {
+  text-decoration: underline;
+}
+
+.producto-main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.producto-card {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 400px;
+}
+
+.producto-titulo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.producto-label {
+  display: block;
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+  color: #374151;
+}
+
+.producto-input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.producto-boton {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 0.6rem 1.5rem;
+  border: none;
+  border-radius: 0.4rem;
+  font-weight: 500;
+  cursor: pointer;
+  float: right;
+}
+
+.producto-boton-cancelar {
+  padding: 0.5rem 1rem;
+  background-color: #bbb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.producto-boton-cancelar:hover {
+  background-color: #999;
+}
+
+.sugerencias-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border: 1px solid #ccc;
+  max-height: 150px;
+  overflow-y: auto;
+  background: white;
+  position: absolute;
+  width: 100%;
+  z-index: 1000;
+  border-radius: 4px;
+}
+
+.sugerencia-item {
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.sugerencia-item:hover {
+  background-color: #f0f0f0;
+}
+
+

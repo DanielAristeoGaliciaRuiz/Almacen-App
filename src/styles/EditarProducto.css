@@ -1,0 +1,102 @@
+.editar-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+.editar-sidebar {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 2rem 1.25rem;
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.editar-sidebar .icon {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  align-self: center;
+}
+
+.editar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.editar-nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.editar-nav a:hover {
+  text-decoration: underline;
+}
+
+.editar-main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.editar-card {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 400px;
+}
+
+.editar-titulo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.editar-label {
+  display: block;
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+  color: #374151;
+}
+
+.editar-input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.editar-botones {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.boton-cancelar {
+  background-color: white;
+  color: #111827;
+  border: 1px solid #d1d5db;
+  padding: 0.5rem 1.2rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.boton-guardar {
+  background-color: #1e3a8a;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  cursor: pointer;
+}

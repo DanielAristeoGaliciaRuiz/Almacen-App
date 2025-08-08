@@ -1,0 +1,28 @@
+.requisiciones-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.requisicion-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 1.2rem;
+  transition: transform 0.2s ease;
+}
+
+.requisicion-card:hover {
+  transform: translateY(-4px);
+}
+
+.requisicion-card h3 {
+  color: #1d3557;
+  margin-bottom: 0.5rem;
+}
+
+.requisicion-card p {
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+}

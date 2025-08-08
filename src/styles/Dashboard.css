@@ -1,0 +1,100 @@
+.dashboard-container {
+  padding: 2rem;
+  background-color: #f9fafb;
+  min-height: 100vh;
+}
+
+.dashboard-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.dashboard-card {
+  display: flex;
+  border-radius: 8px; 
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 540px;
+}
+
+.dashboard-sidebar {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 2rem 1.25rem;
+  width: 220px; 
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.dashboard-sidebar .icon {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  align-self: center;
+}
+
+.dashboard-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem; 
+  font-size: 1rem;
+  width: 100%;
+}
+
+.dashboard-nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.dashboard-nav a:hover {
+  text-decoration: underline;
+}
+
+.dashboard-main {
+  flex-grow: 1;
+  padding: 2rem;
+}
+
+.dashboard-subtitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dashboard-table th,
+.dashboard-table td {
+  text-align: left;
+  padding: 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.95rem;
+}
+
+.dashboard-add {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #28c76f;
+  color: white;
+  border: none;
+  font-size: 24px;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+.dashboard-table-container {
+  max-height: 400px;
+  overflow-y: auto;
+}
